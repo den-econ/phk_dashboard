@@ -49,7 +49,7 @@ df_gabungan <- df_bulan %>%
 base_date <- as.Date("2023-01-01")
 
 # Bulan terakhir yang diekspor/diplot. Ganti SATU baris ini setiap update bulanan.
-END_DATE <- as.Date("2026-08-01")
+END_DATE <- as.Date("2026-10-01")
 
 # ------------------------------
 # 2) TCB & Standardization Helpers
